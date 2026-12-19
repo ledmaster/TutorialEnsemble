@@ -1,5 +1,5 @@
 ## TutorialEnsemble
-![Tutorial](https://img.shields.io/badge/Tutorial-Ensembling-brightgreen.svg)    ![Type Regression](https://img.shields.io/badge/Type-Regression-yellow.svg)
+![Tutorial](https://img.shields.io/badge/Tutorial-Ensembling-brightgreen.svg)    ![Type Regression](https://img.shields.io/badge/Type-Regression-yellow.svg)    [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ### Tutorial: Increasing the Predictive Power of Your Machine Learning Models with Stacking Ensembles
 
